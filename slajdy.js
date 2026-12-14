@@ -24,3 +24,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Telefon nie sprzedaje. Telefon umawia.', quote: 'Jedno zadanie rozmowy: doprowadzić do następnego konkretnego kroku. Wszystko inne jest środkiem.', n: 'Zamknięcie: cel rozmowy to data w kalendarzu, nie „wysłana oferta”.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[2].fig = 'img/tel-matryca.svg';
+window.SLIDES.slides[2].cap = 'Cztery wymiary pytań i trzy głębokości. Cel: poziom liczbowy.';
+window.SLIDES.slides[3].fig = 'img/tel-4u.svg';
+window.SLIDES.slides[3].cap = 'Neutralizacja obiekcji w czterech krokach — i cztery błędy, które ją psują.';
+window.SLIDES.slides[5].fig = 'img/tel-proces.svg';
+window.SLIDES.slides[5].cap = 'Trzy bloki rozmowy i proporcja mówienia: w diagnozie mniej niż połowa czasu.';
