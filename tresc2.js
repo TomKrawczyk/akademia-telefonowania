@@ -267,3 +267,17 @@ Sojusz to nie zgadzanie się na wszystko. To znaczy, że kiedy się nie zgadzasz
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '11': ['img/tel-matryca.svg', 'Matryca pytań: wymiary × głębokości.'],
+    '12': ['img/tel-4u.svg', '4U — cztery kroki neutralizacji obiekcji.'],
+    '13': ['img/tel-proces.svg', 'Trzy bloki rozmowy i proporcja mówienia.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
