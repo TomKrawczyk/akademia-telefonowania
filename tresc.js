@@ -36,7 +36,7 @@ window.ACADEMY = {
             { t: 'h', v: 'Przygotowanie w 5 minut' },
             { t: 'ul', v: [
               'nazwa firmy, branża, wielkość (KRS, CEIDG, strona, LinkedIn)',
-              'jedno konkretne obserwowalne zdarzenie: nowa hala, rekrutacja, wzrost cen energii, zmiana dostawcy',
+              'jedno konkretne obserwowalne zdarzenie: nowy oddział, rekrutacja, nowa inwestycja, zmiana dostawcy',
               'hipoteza problemu i jedna liczba, którą możesz podać',
               'imię i rola osoby, do której dzwonisz',
               'jeden pytanie otwierające, przygotowane dosłownie'
@@ -64,13 +64,13 @@ window.ACADEMY = {
             { t: 'h', v: 'Struktura otwarcia' },
             { t: 'ol', v: [
               '<b>Kto i skąd</b> — imię, nazwisko, firma. Bez „przepraszam, że przeszkadzam”.',
-              '<b>Powód konkretny</b> — obserwacja, nie ogólnik: „widziałem, że otwieracie drugą halę przy Krakowskiej”.',
+              '<b>Powód konkretny</b> — obserwacja, nie ogólnik: „widziałem, że otwieracie drugi oddział przy Krakowskiej”.',
               '<b>Prośba o zgodę</b> — „czy mogę zająć trzy minuty i zadać dwa pytania? Jeśli to nie temat, odłożę słuchawkę”.'
             ] },
             { t: 'scene', title: 'Dobre i złe otwarcie', lines: [
-              { who: 'Źle', cls: 'k', text: 'Dzień dobry, nazywam się... reprezentuję firmę zajmującą się fotowoltaiką i magazynami energii. Mamy kompleksowe rozwiązania dla biznesu, chciałbym przedstawić ofertę...' },
+              { who: 'Źle', cls: 'k', text: 'Dzień dobry, nazywam się... reprezentuję firmę zajmującą się systemami do obsługi zamówień. Mamy kompleksowe rozwiązania dla biznesu, chciałbym przedstawić ofertę...' },
               { who: 'Klient', cls: 'k', text: 'Proszę wysłać mailem. (koniec)' },
-              { who: 'Dobrze', cls: 'c', text: 'Dzień dobry, Tomasz Krawczyk, Ecofundacja. Dzwonię, bo widziałem, że uruchomiliście drugą halę przy Krakowskiej — przy takim profilu zużycia rachunek za energię zwykle rośnie o 30–40 tysięcy rocznie. Mogę zająć trzy minuty i zadać dwa pytania?' }
+              { who: 'Dobrze', cls: 'c', text: 'Dzień dobry, Anna Nowak, Nordis. Dzwonię, bo widziałem, że uruchomiliście drugi oddział przy Krakowskiej — przy takim wolumenie zamówień koszt obsługi zwykle rośnie o 30–40 tysięcy rocznie. Mogę zająć trzy minuty i zadać dwa pytania?' }
             ], note: 'Różnica nie jest w tonie głosu. Jest w tym, czy pierwsze zdanie zawiera coś, czego klient nie wie o sobie samym.' },
             { t: 'h', v: 'Zasady, które ratują otwarcie' },
             { t: 'ul', v: [
@@ -89,7 +89,7 @@ window.ACADEMY = {
           ],
           quiz: {
             q: 'Które zdanie najlepiej pełni rolę „uzasadnienia” w otwarciu?',
-            opts: ['„Jesteśmy liderem na rynku OZE od 2016 roku”', '„Widziałem, że rekrutujecie do drugiej zmiany, co zwykle oznacza wyższe zużycie energii”', '„Mamy promocję ważną do końca miesiąca”', '„Chciałbym przedstawić naszą ofertę”'],
+            opts: ['„Jesteśmy liderem na rynku systemów dla firm od 2016 roku”', '„Widziałem, że rekrutujecie do drugiej zmiany, co zwykle oznacza wyższy wolumen zamówień”', '„Mamy promocję ważną do końca miesiąca”', '„Chciałbym przedstawić naszą ofertę”'],
             a: 1,
             why: 'Uzasadnienie musi wynikać z obserwacji klienta i prowadzić do hipotezy problemu. Informacje o twojej firmie nie są powodem, dla którego klient ma rozmawiać.'
           }
@@ -107,7 +107,7 @@ window.ACADEMY = {
             { t: 'p', v: 'Kolejność jest nienegocjowalna: najpierw pytania, potem wartość. Handlowiec, który w drugiej minucie przechodzi do oferty, sprzedaje losowo. Handlowiec, który najpierw diagnozuje, mówi potem o tym, co klient sam nazwał problemem — i wtedy argument nie wymaga wiary, bo jest odpowiedzią.' },
             { t: 'h', v: 'Cztery pytania, które robią robotę' },
             { t: 'tbl', head: ['Pytanie', 'Co ustawia'], rows: [
-              ['„Jak dziś wygląda u was zużycie energii i rachunek miesięczny?”', 'punkt odniesienia i skalę problemu'],
+              ['„Jak dziś wygląda u was liczba zamówień i koszt ich obsługi?”', 'punkt odniesienia i skalę problemu'],
               ['„Co was w tym najbardziej uwiera — koszt, pewność dostaw, formalności?”', 'hierarchię potrzeb'],
               ['„Ile to kosztuje rocznie, jeśli nic się nie zmieni?”', 'koszt bezczynności'],
               ['„Kto jeszcze patrzy na tę decyzję?”', 'mapę decyzyjną']
@@ -115,7 +115,7 @@ window.ACADEMY = {
             { t: 'p', v: 'Czwarte pytanie jest krytyczne w B2B. Jeśli zadajesz je dopiero na końcu, dowiadujesz się o dyrektorze finansowym po trzech tygodniach pracy nad ofertą.' },
             { t: 'psy', v: '<b>Dlaczego to działa:</b> kiedy klient sam wypowiada problem, uruchamia się efekt zaangażowania — jego własne zdanie waży więcej niż twoje. Twoja późniejsza propozycja brzmi jak rozwiązanie jego sprawy, a nie jak reklama.' },
             { t: 'h', v: 'Prezentacja w jednym zdaniu' },
-            { t: 'p', v: 'Po diagnozie nie streszczaj oferty. Powiedz jedno zdanie łączące usłyszany problem z konkretnym efektem: „Skoro koszt energii to 40 tysięcy rocznie i rośnie, pokażę jedno rozwiązanie, które obniża go o około połowę — i powiem, czego nie obejmuje”.' },
+            { t: 'p', v: 'Po diagnozie nie streszczaj oferty. Powiedz jedno zdanie łączące usłyszany problem z konkretnym efektem: „Skoro koszt obsługi to 40 tysięcy rocznie i rośnie, pokażę jedno rozwiązanie, które obniża go o około połowę — i powiem, czego nie obejmuje”.' },
             { t: 'warn', v: '<b>Nie mów wszystkiego.</b> Trzy korzyści to trzy rzeczy do zapomnienia. Jedna korzyść powiązana z wypowiedzianym przez klienta problemem działa lepiej niż lista dziesięciu funkcji.' }
           ],
           key: [
@@ -124,7 +124,7 @@ window.ACADEMY = {
             'Prezentacja to jedno zdanie wiążące problem z efektem, plus zakres, którego nie obejmuje.'
           ],
           quiz: {
-            q: 'Klient mówi: „Rachunki nas zabijają, ale najbardziej boimy się przestoju”. Co prezentujesz?',
+            q: 'Klient mówi: „Koszty nas zabijają, ale najbardziej boimy się przestoju”. Co prezentujesz?',
             opts: ['Pełną ofertę z wszystkimi parametrami', 'Rozwiązanie obniżające koszt z zabezpieczeniem zasilania, w kolejności: przestój, potem koszt', 'Tylko najtańszy wariant', 'Prosisz o spotkanie bez omawiania szczegółów'],
             a: 1,
             why: 'Klient sam ustawił hierarchię: przestój wyżej niż koszt. Prezentacja w tej kolejności dowodzi, że słuchałeś. Odwrotna kolejność brzmi jak sprzedaż katalogowa.'
@@ -135,13 +135,13 @@ window.ACADEMY = {
           title: 'Kroki 6–7: dowód i obiekcja',
           lede: 'Jak podpierać wartość dowodem i jak traktować obiekcję jako informację, a nie atak.',
           blocks: [
-            { t: 'p', v: 'Dowód to nie opinia o twojej firmie. Dowód to fakt, który klient może sprawdzić: nazwa firmy z podobnym profilem, liczba instalacji, termin serwisu zapisany w umowie, karta techniczna, wyliczenie z założeniami. Im bardziej konkretny, tym mniej miejsca na „muszę to przemyśleć”.' },
+            { t: 'p', v: 'Dowód to nie opinia o twojej firmie. Dowód to fakt, który klient może sprawdzić: nazwa firmy z podobnym profilem, liczba wdrożeń, termin reakcji zapisany w umowie, karta techniczna, wyliczenie z założeniami. Im bardziej konkretny, tym mniej miejsca na „muszę to przemyśleć”.' },
             { t: 'h', v: 'Cztery typy dowodu' },
             { t: 'ul', v: [
               '<b>Referencja imienna</b> — firma z tej samej branży i skali, najlepiej z regionu',
-              '<b>Liczba</b> — 1 400 instalacji, 48 godzin serwisu, 12 lat gwarancji',
+              '<b>Liczba</b> — 1 400 wdrożeń, reakcja w 48 godzin, 12 lat wsparcia',
               '<b>Dokument</b> — umowa, karta techniczna, certyfikat, protokół odbioru',
-              '<b>Demonstracja</b> — monitoring online u klienta, zdjęcia z montażu, wideo z hali'
+              '<b>Demonstracja</b> — panel klienta online, zdjęcia z wdrożenia, wideo z pracy zespołu'
             ] },
             { t: 'h', v: 'Obiekcja to informacja, nie atak' },
             { t: 'p', v: 'Pod każdą obiekcją jest pytanie, na które klient boi się zapytać wprost. „Za drogo” znaczy najczęściej „nie widzę różnicy w stosunku do tańszej opcji”. „Muszę pogadać ze wspólnikiem” znaczy „nie mam argumentów, żeby go przekonać”.' },
@@ -174,7 +174,7 @@ window.ACADEMY = {
             { t: 'h', v: 'Trzy formaty domknięcia' },
             { t: 'ul', v: [
               '<b>Termin spotkania:</b> „Mam wolne czwartek 10:00 albo piątek 13:00. Który wpisać?”',
-              '<b>Wizja lokalna:</b> „Potrzebuję 40 minut na dachu, żeby podać realną liczbę. Wtorek rano czy środa po południu?”',
+              '<b>Wizja lokalna:</b> „Potrzebuję 40 minut na miejscu, żeby podać realną liczbę. Wtorek rano czy środa po południu?”',
               '<b>Materiał do decyzji:</b> „Wyślę wyliczenie z trzema wariantami. Zadzwonię w poniedziałek o 9:00, żeby omówić różnice — pasuje?”'
             ] },
             { t: 'h', v: 'Krok 9: co robisz w ciągu 15 minut po rozmowie' },
@@ -213,15 +213,15 @@ window.ACADEMY = {
             { t: 'h', v: 'Zasady rozmowy z bramkarzem' },
             { t: 'ul', v: [
               'traktuj ją jak klienta, nie jak przeszkodę — imię, spokój, zero presji',
-              'pytaj o rolę, nie o nazwisko: „kto u was odpowiada za koszty energii?”',
+              'pytaj o rolę, nie o nazwisko: „kto u was odpowiada za koszty obsługi?”',
               'nie kłam („dzwonię w sprawie, którą ustalałem z panem X”) — to się zawsze wydaje',
               'proś o pomoc, nie o przełączenie: „pomoże mi pani trafić do właściwej osoby?”',
               'zostaw powód, który da się przekazać w jednym zdaniu'
             ] },
             { t: 'scene', title: 'Scenka: sekretariat', lines: [
-              { who: 'Handlowiec', cls: 'c', text: 'Dzień dobry, Tomasz Krawczyk. Dzwonię w sprawie kosztów energii — kto u państwa się tym zajmuje?' },
+              { who: 'Handlowiec', cls: 'c', text: 'Dzień dobry, Anna Nowak. Dzwonię w sprawie kosztów obsługi zamówień — kto u państwa się tym zajmuje?' },
               { who: 'Sekretariat', cls: 'k', text: 'Pan dyrektor techniczny, ale on jest na produkcji.' },
-              { who: 'Handlowiec', cls: 'c', text: 'Rozumiem. Żeby nie zawracać mu głowy bez potrzeby — czy wie pani, kto podpisuje umowy z dostawcami energii: dyrektor techniczny czy finansowy?' },
+              { who: 'Handlowiec', cls: 'c', text: 'Rozumiem. Żeby nie zawracać mu głowy bez potrzeby — czy wie pani, kto podpisuje umowy z dostawcami systemów: dyrektor operacyjny czy finansowy?' },
               { who: 'Sekretariat', cls: 'k', text: 'Techniczny przygotowuje, finansowy podpisuje. Najlepiej dzwonić po 15:00.' },
               { who: 'Handlowiec', cls: 'c', text: 'Dziękuję, to bardzo pomogło. Zadzwonię po 15:00 i powiem, że pani mnie pokierowała.' }
             ], note: 'Trzy informacje w 40 sekund: kto przygotowuje, kto podpisuje, kiedy dzwonić.' },
@@ -234,7 +234,7 @@ window.ACADEMY = {
           ],
           quiz: {
             q: 'Najlepsze pytanie do osoby odbierającej telefon w firmie?',
-            opts: ['„Z kim rozmawiam?”', '„Kto u was odpowiada za koszty energii i kto podpisuje takie umowy?”', '„Czy zastałem dyrektora?”', '„Kiedy dyrektor będzie dostępny?”'],
+            opts: ['„Z kim rozmawiam?”', '„Kto u was odpowiada za koszty obsługi i kto podpisuje takie umowy?”', '„Czy zastałem dyrektora?”', '„Kiedy dyrektor będzie dostępny?”'],
             a: 1,
             why: 'Pytanie o rolę i podział odpowiedzialności daje mapę decyzyjną i naturalnie prowadzi do właściwej osoby. Pozostałe pytania zamykają rozmowę lub ją spłycają.'
           }
