@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Telefonowania</title>
+    <link>https://tomkrawczyk.github.io/akademia-telefonowania/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Telefonowania. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-telefonowania/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-telefonowania/img/cover.png</url><title>Akademia Telefonowania</title><link>https://tomkrawczyk.github.io/akademia-telefonowania/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Dziewięć kroków i jeden cel rozmowy</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/01-dziewiec-krokow-i-jeden-cel-rozmowy.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/01-dziewiec-krokow-i-jeden-cel-rozmowy.mp3" length="1237985" type="audio/mpeg"/>
+      <itunes:duration>2:35</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · Kroki 1–3: otwarcie w 30 sekund</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/02-kroki-13-otwarcie-w-30-sekund.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/02-kroki-13-otwarcie-w-30-sekund.mp3" length="1266204" type="audio/mpeg"/>
+      <itunes:duration>2:38</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · Kroki 4–5: diagnoza przed prezentacją</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/03-kroki-45-diagnoza-przed-prezentacja.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/03-kroki-45-diagnoza-przed-prezentacja.mp3" length="1191907" type="audio/mpeg"/>
+      <itunes:duration>2:29</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · Kroki 6–7: dowód i obiekcja</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/04-kroki-67-dowod-i-obiekcja.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/04-kroki-67-dowod-i-obiekcja.mp3" length="1223193" type="audio/mpeg"/>
+      <itunes:duration>2:33</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · Kroki 8–9: domknięcie i follow-up</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/05-kroki-89-domkniecie-i-follow-up.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/05-kroki-89-domkniecie-i-follow-up.mp3" length="1015455" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · Bramkarz, sekretarka, infolinia</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/06-bramkarz-sekretarka-infolinia.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/06-bramkarz-sekretarka-infolinia.mp3" length="1103578" type="audio/mpeg"/>
+      <itunes:duration>2:18</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Trzy osoby w jednej firmie</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/07-trzy-osoby-w-jednej-firmie.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/07-trzy-osoby-w-jednej-firmie.mp3" length="1092437" type="audio/mpeg"/>
+      <itunes:duration>2:16</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Mierniki i dyscyplina telefonowania</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/08-mierniki-i-dyscyplina-telefonowania.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/08-mierniki-i-dyscyplina-telefonowania.mp3" length="1230494" type="audio/mpeg"/>
+      <itunes:duration>2:34</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Mrozowski: telefon jako rzemiosło, nie talent</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/09-mrozowski-telefon-jako-rzemioso-nie-talent.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/09-mrozowski-telefon-jako-rzemioso-nie-talent.mp3" length="1577257" type="audio/mpeg"/>
+      <itunes:duration>3:17</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · 27 zasad rozmowy telefonicznej</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/10-27-zasad-rozmowy-telefonicznej.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/10-27-zasad-rozmowy-telefonicznej.mp3" length="1520409" type="audio/mpeg"/>
+      <itunes:duration>3:10</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · Matryca zadawania pytań</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/11-matryca-zadawania-pytan.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/11-matryca-zadawania-pytan.mp3" length="1263891" type="audio/mpeg"/>
+      <itunes:duration>2:38</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Neutralizacja obiekcji metodą 4U</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/12-neutralizacja-obiekcji-metoda-4u.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/12-neutralizacja-obiekcji-metoda-4u.mp3" length="1495836" type="audio/mpeg"/>
+      <itunes:duration>3:07</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>13 · Model DSA: diagnoza, sugestia, akceptacja</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/13-model-dsa-diagnoza-sugestia-akceptacja.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/13-model-dsa-diagnoza-sugestia-akceptacja.mp3" length="1421156" type="audio/mpeg"/>
+      <itunes:duration>2:58</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 13 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>14 · Sojusz z klientem zamiast walki</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/14-sojusz-z-klientem-zamiast-walki.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-telefonowania/dist/audio/14-sojusz-z-klientem-zamiast-walki.mp3" length="1395802" type="audio/mpeg"/>
+      <itunes:duration>2:54</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 14 akademii Akademia Telefonowania, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>
